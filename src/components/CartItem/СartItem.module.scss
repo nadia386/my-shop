@@ -1,0 +1,38 @@
+.cartItem {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--light-color);
+
+  .itemImage {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .itemInfo {
+    flex: 1;
+
+    h4 {
+      margin: 0 0 4px 0;
+      color: var(--dark-color);
+    }
+
+    p {
+      margin: 0 0 8px 0;
+      color: var(--accent-color);
+      font-weight: bold;
+    }
+  }
+
+  .quantityControls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+
+    :global(.ant-input-number) {
+      width: 70px;
+    }
+  }
+}

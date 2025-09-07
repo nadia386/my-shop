@@ -1,0 +1,102 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Яблоки свежие",
+      "category": "Еда",
+      "price": 100,
+      "image": "https://avatars.mds.yandex.net/i?id=272d8637ca476ddc2d7f85975a727633_l-6849173-images-thumbs&n=13"
+    },
+    {
+      "id": 2,
+      "name": "Футболка",
+      "category": "Одежда",
+      "price": 1200,
+      "image": "https://i.etsystatic.com/53766280/r/il/2790d4/6317678973/il_680x540.6317678973_f8s2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Наушники для кота",
+      "category": "Электроника",
+      "price": 3500,
+      "image": "https://i.pinimg.com/736x/9b/98/45/9b984551f77ca14555200316bde5b2bf.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Хлеб",
+      "category": "Еда",
+      "price": 50,
+      "image": "https://i.pinimg.com/originals/51/6d/bf/516dbf86aa785920630c911629a3a274.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Куртка модная",
+      "category": "Одежда",
+      "price": 5000,
+      "image": "https://i.pinimg.com/1200x/b5/9c/08/b59c08b50ba5a358b1b45a1084384fda.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Молоко",
+      "category": "Еда",
+      "price": 80,
+      "image": "https://i.pinimg.com/736x/d7/7f/7e/d77f7e30575406452d52756f0d2e4f4c.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Джинсы",
+      "category": "Одежда",
+      "price": 2500,
+      "image": "https://i.pinimg.com/736x/5e/28/4c/5e284c9c8618971002ebd9a1bbce0f57.jpg"
+    },
+    {
+      "id": 8,
+      "name": "айфон 16 ультра",
+      "category": "Электроника",
+      "price": 30000,
+      "image": "https://image.kazanexpress.ru/cjs6uc2eqv6b49mm8b20/original.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Торт",
+      "category": "Еда",
+      "price": 120,
+      "image": "https://static.life.ru/ip/unsafe/rs:fit:1200:/q:95/sh:0.5/czM6Ly9saWZlLXN0YXRpYy9wdWJsaWNhdGlvbnMvMjAyNS8xLzE1Lzc1NjE5NTY5NTM0MS4zODUzLndlYnA="
+    },
+    {
+      "id": 10,
+      "name": "Кроссовки",
+      "category": "Одежда",
+      "price": 4000,
+      "image": "https://avatars.mds.yandex.net/i?id=a294e4b4428d90683b8b208ad54260ce_l-12480039-images-thumbs&n=13"
+    },
+    {
+      "id": 11,
+      "name": "Ноутбук",
+      "category": "Электроника",
+      "price": 50000,
+      "image": "https://cs.pikabu.ru/post_img/big/2012-12_6/1356812671_1560043034.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Суп",
+      "category": "Еда",
+      "price": 70,
+      "image": "https://a.d-cd.net/DAuvaNXJpsdC_yTiAbZzHjD97N4-1920.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Колготки",
+      "category": "Одежда",
+      "price": 1800,
+      "image": "https://avatars.mds.yandex.net/i?id=966a2bdf257dbdd9ef21d8686eee86a2_l-5865432-images-thumbs&ref=rim&n=13&w=999&h=999"
+    },
+    {
+      "id": 14,
+      "name": "Часы",
+      "category": "Электроника",
+      "price": 15000,
+      "image": "https://i.pinimg.com/736x/a4/be/41/a4be411b855f8f5011ad010d0b749296.jpg"
+    }
+  ]
+}
