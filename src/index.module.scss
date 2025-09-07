@@ -1,0 +1,17 @@
+:root {
+  --accent-color: #F896A3;
+  --accent-color-dark: #F87592;
+  --dark-color: #242021;
+  --light-color: #CCBEB3;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.6;
+  color: var(--dark-color);
+}

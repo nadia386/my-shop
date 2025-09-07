@@ -1,0 +1,63 @@
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.kz {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.pagination {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+}
+.pagination :global {
+  .ant-pagination-item {
+    border: 1px solid var(--light-color);
+    
+    a {
+      color: var(--dark-color);
+    }
+
+    &:hover {
+      border-color: var(--accent-color);
+      
+      a {
+        color: var(--accent-color);
+      }
+    }
+  }
+
+  .ant-pagination-item-active {
+    background: var(--accent-color);
+    border-color: var(--accent-color);
+
+    a {
+      color: white;
+    }
+
+    &:hover {
+      background: var(--accent-color-dark);
+      border-color: var(--accent-color-dark);
+    }
+  }
+
+  .ant-pagination-prev,
+  .ant-pagination-next {
+    .ant-pagination-item-link {
+      border: 1px solid var(--light-color);
+      color: var(--dark-color);
+
+      &:hover {
+        border-color: var(--accent-color);
+        color: var(--accent-color);
+      }
+    }
+  }
+}

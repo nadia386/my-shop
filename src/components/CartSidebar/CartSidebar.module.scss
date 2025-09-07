@@ -1,0 +1,88 @@
+.cartSidebar {
+  :global(.ant-drawer-header) {
+    border-bottom: 2px solid var(--accent-color);
+  }
+
+  :global(.ant-drawer-title) {
+    color: var(--accent-color);
+    font-weight: bold;
+  }
+}
+
+.cartContent {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.emptyCart {
+  text-align: center;
+  color: var(--light-color);
+  font-size: 16px;
+  margin-top: 50px;
+}
+
+.itemsList {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.cartItem {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--light-color);
+
+  .itemImage {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .itemInfo {
+    flex: 1;
+
+    h4 {
+      margin: 0 0 4px 0;
+      color: var(--dark-color);
+    }
+
+    p {
+      margin: 0 0 8px 0;
+      color: var(--accent-color);
+      font-weight: bold;
+    }
+  }
+
+  .quantityControls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+
+    :global(.ant-input-number) {
+      width: 70px;
+    }
+  }
+}
+
+.cartTotal {
+  padding: 20px 0;
+  border-top: 2px solid var(--accent-color);
+
+  h3 {
+    color: var(--dark-color);
+    margin-bottom: 16px;
+    text-align: center;
+  }
+
+  :global(.ant-btn-primary) {
+    background: var(--accent-color);
+    border-color: var(--accent-color);
+
+    &:hover {
+      background: var(--accent-color-dark);
+      border-color: var(--accent-color-dark);
+    }
+  }
+}
